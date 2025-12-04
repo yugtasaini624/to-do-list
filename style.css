@@ -1,0 +1,157 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+header{
+    height: 70px;
+    width: 100%;
+    background-color: #0d1828;
+    margin-bottom: 30px;
+}
+
+.topHeading{
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #f1faee;
+    padding: 15px 0px;
+}
+
+.container{
+    width: 40%;
+    min-height: 94vh;
+    display:block;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;
+    margin: 0 auto;
+}
+
+h3{
+    margin-bottom: 10px;
+}
+
+.subCont{
+    margin: 4vh;
+}
+
+.addTask{
+    height: 14vh;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 0.3rem;
+    margin-bottom: 20px;
+}
+
+#taskAddBtn{
+    align-items: center;
+    text-align: center;
+    margin: 10px 0px 15px 105px;
+    border: none;
+    width: 50%;
+    height: 25px;
+    border-radius: 1rem;
+    background-color: #0d1828;
+    color:#f1faee;
+}
+
+#taskAddBtn:hover{
+    background-color: #12233e;
+}
+
+#taskNameL{
+    margin: 10px 0px 10px 20px;
+    font-weight: 500;
+    font-family:'Times New Roman', Times, serif;
+}
+
+#taskNameIp {
+    margin: 10px 10px 10px 20px;
+    width: 60%;
+    color:#0d1828;
+}
+
+.givenTask{
+    width: 100%;  
+    min-height: 100px;
+}
+
+/* Task items */
+.task {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 0 10px;
+    border: 2px solid black;
+    height: 60px;
+    border-radius: 0.5rem;
+    margin-bottom: 15px;
+    flex-wrap: wrap; 
+}
+
+.p{
+    flex: 1;
+    margin: 0;
+    font-size: 15px;
+    word-break: break-word; 
+}
+
+/* Buttons */
+.cancelBtn{
+    border: none;
+    background: none;
+    font-size: 10px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+i:hover{
+    background-color: rgb(249, 220, 220);
+}
+
+.completedBtn{
+    font-size: 12px;
+    height: 20px;
+    width: 80px;
+    background-color: green;
+    color:#f1faee;
+    border: none;
+    cursor: pointer;
+}
+
+.completedBtn:hover{
+    background-color: rgb(1, 165, 1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .container{
+        width: 90%;
+    }
+
+    #taskAddBtn{
+        text-align: center;
+        width: 90%;
+        margin-left: 10px;
+        margin-top: 10px;
+    }
+
+    #taskNameIp {
+        text-align: center;
+        width: 90%;
+        margin-left: 10px;
+        margin-top: 10px;
+    }
+
+    .task {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+    }
+
+    .cancelBtn, .completedBtn {
+        margin-left: 0;
+        margin-top: 5px;
+    }
+}
